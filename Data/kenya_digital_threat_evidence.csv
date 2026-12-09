@@ -1,0 +1,7 @@
+﻿threat_id,year,threat_type,affected_group,documented_finding,source,source_url,evidence_location
+DT001,2019,Online harassment,Women journalists,A later ARTICLE 19 report cites a survey of 61 journalists in which 75% reported online harassment.,ARTICLE 19,https://www.article19.org/wp-content/uploads/2023/05/Going-Upstream_PROTECT_FINAL_18.05.23-web.pdf#page=5,"Page 5, footnote 2"
+DT002,2023,Platform blocking,Telegram users,Telegram access was restricted during KCSE examinations.,OONI,https://ooni.org/post/2025-kenya-blocked-telegram-kcse-exams/,2023 findings
+DT003,2024,Platform blocking,Telegram users,Telegram restrictions recurred during KCSE examinations.,OONI,https://ooni.org/post/2025-kenya-blocked-telegram-kcse-exams/,2024 findings
+DT004,2024,Internet disruption,Internet users,Connectivity disruption was reported during the June 25 Finance Bill protests; cause not established here.,Internet Society,https://pulse-dev.internetsociety.org/en/blog/2024/06/kenya-internet-disrupted-amidst-protests/,June 25 measurements
+DT005,2024–2025,Online harassment,Young activists,Reported online intimidation and smear campaigns.,Amnesty International,https://www.amnesty.org/en/documents/afr32/0471/2025/en/,Page 62 (provisional)
+DT006,2024–2025,Targeted disinformation,Young activists,Reported misleading campaigns targeting protesters.,Amnesty International,https://www.amnesty.org/en/documents/afr32/0471/2025/en/,Page 62 (provisional)

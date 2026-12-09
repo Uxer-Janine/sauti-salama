@@ -1,0 +1,9 @@
+﻿metric,value,unit,sample_size,period,source_url,limitations
+Online harassment among surveyed women journalists,75,percent,61,2019 report,https://ijnet.org/en/story/report-finds-kenyan-women-journalists-face-online-harassment-makes-recommendations,Reported survey; not national prevalence
+Legal threats among respondents,42,percent,,2026 report,https://www.trust.org/resource/weaponising-the-law-kenya/,Broader legal threats; denominator not extracted
+Violent threats among interviewed defenders,9,people,31,2024 protests,https://www.amnesty.org/en/latest/news/2025/11/kenyan-weaponized-social-media-and-digital-tools-to-suppress-gen-z-protests/,Interview sample; not journalist prevalence
+Internet freedom score,64,score out of 100,,2024,https://freedomhouse.org/fil/node/7735,Index not incident count
+Internet freedom score,58,score out of 100,,2025,https://freedomhouse.org/fil/node/7735,Index not incident count
+Abductions and disappearances,82,cases,,June-December 2024,https://www.knchr.org/Articles/ArtMID/2432/ArticleID/1213/Statement-on-the-Recent-Surge-of-,Not all journalists; digital causal mechanism unknown
+Still missing at statement date,29,people,,December 2024,https://www.knchr.org/Articles/ArtMID/2432/ArticleID/1213/Statement-on-the-Recent-Surge-of-,Subset of 82; historical snapshot
+Networks with Telegram Web blocking,3,minimum networks,,2025-06-25,https://explorer.ooni.org/findings/2025-kenya-blocks-access-to-telegram-amid-anti-government-protes,Measurement coverage limited
