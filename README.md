@@ -4,7 +4,7 @@
 
 ![Sauti Salama](./images/sauti-salama.png)
 
-**Author:** Janine Robi Makore
+**Author:** Janine Robi Makorre
 
 ## 1. Project Overview
 
